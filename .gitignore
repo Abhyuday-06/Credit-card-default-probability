@@ -1,0 +1,22 @@
+# Large data files
+Dev_data_to_be_shared.csv
+validation_data_to_be_shared.csv
+validation_predictions.csv
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
